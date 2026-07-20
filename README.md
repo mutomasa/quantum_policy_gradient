@@ -4,6 +4,10 @@
 
 本ドキュメントでは、実装の背後にある量子強化学習(QRL: Quantum Reinforcement Learning)の理論、変分量子回路の構造、および古典機械学習との技術的な比較を詳細に解説します。
 
+## 画面イメージ
+<img width="1347" height="824" alt="image" src="https://github.com/user-attachments/assets/6e78db80-b1f9-42fd-81bc-0675c94316a9" />
+
+
 ---
 
 ## 目次
